@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find the Animal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="game-wrapper">
+  <h1>Find the Animal</h1>
+
+  <div class="controls">
+    <input type="text" id="playerName" placeholder="Enter your name" />
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <div class="info-bar">
+    <div class="info-box">Score: <span id="score">0</span></div>
+    <div class="info-box">Game Time: <span id="gameTimer">30</span>s</div>
+    <div class="info-box">Round Time: <span id="roundTimer">5</span>s</div>
+  </div>
+
+  <div id="gameArea">
+    <img id="target" src="img/animal.png" alt="Hidden animal" />
+  </div>
+
+  <div class="bottom-panel">
+    <p id="message">Press start to begin.</p>
+    <button id="submitBtn" disabled>Submit Score</button>
+  </div>
+
+  <div class="scores-section">
+    <div class="score-card">
+      <h2>Scoreboard</h2>
+      <ol id="scoreList"></ol>
+    </div>
+
+    <div class="score-card">
+      <h2>Your Previous Results</h2>
+      <div id="localScores"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
